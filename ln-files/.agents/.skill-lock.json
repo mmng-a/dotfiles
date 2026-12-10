@@ -64,24 +64,6 @@
       "installedAt": "2026-05-19T07:15:28Z",
       "updatedAt": "2026-05-19T07:15:28Z"
     },
-    "figma": {
-      "source": "openai/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/openai/skills.git",
-      "skillPath": "skills/.curated/figma/SKILL.md",
-      "skillFolderHash": "b61e723c00a0757daf549ac6d8835ef1c3a7ed10",
-      "installedAt": "2026-05-24T16:21:44.264Z",
-      "updatedAt": "2026-05-24T16:21:44.264Z"
-    },
-    "figma-implement-design": {
-      "source": "openai/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/openai/skills.git",
-      "skillPath": "skills/.curated/figma-implement-design/SKILL.md",
-      "skillFolderHash": "122e36f32ef3fc85374d70c4fb62a83861816e40",
-      "installedAt": "2026-05-24T16:21:44.267Z",
-      "updatedAt": "2026-05-24T16:21:44.267Z"
-    },
     "playwright": {
       "source": "openai/skills",
       "sourceType": "github",
